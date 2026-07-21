@@ -1,0 +1,10 @@
+FrameworkDesign\Data\DataReader$1.class
+FrameworkDesign\Data\DataReader.class
+Frameworkusingmaven\pageobjects\LandingPage.class
+Frameworkusingmaven\pageobjects\AbstractComponent.class
+Frameworkusingmaven\pageobjects\CheckoutPage.class
+Frameworkusingmaven\pageobjects\OrderPage.class
+Frameworkusingmaven\pageobjects\ConfirmationPage.class
+Frameworkusingmaven\pageobjects\CartPage.class
+Frameworkusingmaven\pageobjects\ProductCatalogue.class
+resources\ExtentReporterNG.class

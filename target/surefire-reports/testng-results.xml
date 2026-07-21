@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-19T02:28:56 IST" name="Suite" finished-at="2026-07-19T02:29:49 IST" duration-ms="53059">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.LoginErrorValidation()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" name="LoginErrorValidation" class="Frameworkusingmaven.ErrorValidationsTest"/>
+        <method signature="ErrorValidationsTest.ProductErrorValidation()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" name="ProductErrorValidation" class="Frameworkusingmaven.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" name="submitOrder" class="Frameworkusingmaven.SubmitOrderTest"/>
+        <method signature="SubmitOrderTest.OrderHistoryTest()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" name="OrderHistoryTest" class="Frameworkusingmaven.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-07-19T02:28:56 IST" name="ErrorValidationsTest" finished-at="2026-07-19T02:29:35 IST" duration-ms="38999">
+      <class name="Frameworkusingmaven.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:28:56 IST" name="launchApplication" finished-at="2026-07-19T02:29:03 IST" duration-ms="6607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:29:03 IST" name="LoginErrorValidation" finished-at="2026-07-19T02:29:04 IST" duration-ms="1249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:29:04 IST" name="tearDown" finished-at="2026-07-19T02:29:05 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:29:05 IST" name="launchApplication" finished-at="2026-07-19T02:29:07 IST" duration-ms="2381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="ProductErrorValidation()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:29:07 IST" name="ProductErrorValidation" finished-at="2026-07-19T02:29:35 IST" duration-ms="27943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Frameworkusingmaven.ErrorValidationsTest@31ea9581]" started-at="2026-07-19T02:29:35 IST" name="tearDown" finished-at="2026-07-19T02:29:35 IST" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Frameworkusingmaven.ErrorValidationsTest -->
+    </test> <!-- ErrorValidationsTest -->
+    <test started-at="2026-07-19T02:28:56 IST" name="SubmitOrderTest" finished-at="2026-07-19T02:29:49 IST" duration-ms="53059">
+      <class name="Frameworkusingmaven.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:28:57 IST" name="launchApplication" finished-at="2026-07-19T02:29:03 IST" duration-ms="6123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:03 IST" name="submitOrder" data-provider="getData" finished-at="2026-07-19T02:29:19 IST" duration-ms="16347" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Aaa@1234, product=ADIDAS ORIGINAL, email=aryanw@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:19 IST" name="tearDown" finished-at="2026-07-19T02:29:20 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:20 IST" name="launchApplication" finished-at="2026-07-19T02:29:27 IST" duration-ms="7445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:27 IST" name="submitOrder" data-provider="getData" finished-at="2026-07-19T02:29:43 IST" duration-ms="15696" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Pawa@1234, product=ADIDAS ORIGINAL, email=pawaa@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:43 IST" name="tearDown" finished-at="2026-07-19T02:29:43 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:43 IST" name="launchApplication" finished-at="2026-07-19T02:29:48 IST" duration-ms="5029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:48 IST" name="OrderHistoryTest" finished-at="2026-07-19T02:29:49 IST" depends-on-methods="Frameworkusingmaven.SubmitOrderTest.submitOrder" duration-ms="1091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Frameworkusingmaven.SubmitOrderTest@750e2b97]" started-at="2026-07-19T02:29:49 IST" name="tearDown" finished-at="2026-07-19T02:29:49 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Frameworkusingmaven.SubmitOrderTest -->
+    </test> <!-- SubmitOrderTest -->
+  </suite> <!-- Suite -->
+</testng-results>
